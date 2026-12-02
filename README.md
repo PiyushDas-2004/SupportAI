@@ -32,7 +32,7 @@ Open http://127.0.0.1:8002. Settings: `SUPPORTAI_MODEL` (default `gemma4:e4b`, `
 
 ## Limitations
 
-- The training set (about 110 examples) and knowledge base (16 passages) are small, fictional demo data.
+- The training set (about 100 examples) and knowledge base (16 passages) are small, fictional demo data.
 - Pattern-based guardrails can be bypassed by paraphrases or other languages.
 - Entity extraction is regex-based.
 - The number check does not verify non-numeric claims.
